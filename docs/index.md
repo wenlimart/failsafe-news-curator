@@ -1,33 +1,30 @@
 # Failsafe News Curator
 フェイルセーフ型ニュースキュレーション基盤
 
-更新日時：2026-12-01 19:04 JST (10:04 UTC)
+更新日時：2026-12-03 01:56 JST (16:56 UTC)
 
 ---
 
 ## 今日の掲載記事
 
-自動選別により、低リスク・一次情報・新鮮と判定された記事 4 件を掲載しています。
+自動選別により、低リスク・一次情報・新鮮と判定された記事 1 件を掲載しています。
 
-### 2026-11-30
+### 2026-12-02
 
-- [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) — [Google AI Blog](#article-innovation-and-ai-technology-developers-tools-goog)
-- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — [Google AI Blog](#article-products-and-platforms-products-search-search-serv)
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — [OpenAI News](#article-business-customer-stories-netomi-2026)
-- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — [OpenAI News](#article-index-people-must-remain-in-control-of-the-future)
+- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) — [OpenAI News](#article-index-bringing-dots-to-more-people-in-chatgpt)
 
 [過去ログを見る](archive/)
 
 ---
 
-<a id="article-innovation-and-ai-technology-developers-tools-goog"></a>
+<a id="article-index-bringing-dots-to-more-people-in-chatgpt"></a>
 
-### [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+### [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 
-- **ソース：** Google AI Blog（`official_blog`）
-- **公開日時：** 2026-11-30T17:00:00+00:00
-- **記事URL：** https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
-- **一次ソース：** https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/（`official_blog`）
+- **ソース：** OpenAI News（`official_blog`）
+- **公開日時：** 2026-12-02T00:00:00+00:00
+- **記事URL：** https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+- **一次ソース：** https://openai.com/index/bringing-dots-to-more-people-in-chatgpt（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
@@ -42,82 +39,7 @@
 
 **本文プレビュー：**
 
-> Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.
-
----
-
-<a id="article-products-and-platforms-products-search-search-serv"></a>
-
-### [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)
-
-- **ソース：** Google AI Blog（`official_blog`）
-- **公開日時：** 2026-11-30T15:00:00+00:00
-- **記事URL：** https://blog.google/products-and-platforms/products/search/search-services-history-controls/
-- **一次ソース：** https://blog.google/products-and-platforms/products/search/search-services-history-controls/（`official_blog`）
-- **QAフラグ：** body_text_too_short
-
-| スコア | 値 |
-|--------|-----|
-| Importance     | ███████░░░ 78 |
-| Trust          | ██████████ 100 |
-| Risk（低=安全）| █░░░░░░░░░ 15 |
-| Freshness      | ██████████ 100 |
-| Expression Risk| ░░░░░░░░░░ 0 |
-
-- **Trust Category：** `primary`
-- **判定理由：** 全条件クリア
-
----
-
-<a id="article-business-customer-stories-netomi-2026"></a>
-
-### [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
-
-- **ソース：** OpenAI News（`official_blog`）
-- **公開日時：** 2026-11-30T08:00:00+00:00
-- **記事URL：** https://openai.com/business/customer-stories/netomi-2026
-- **一次ソース：** https://openai.com/business/customer-stories/netomi-2026（`official_blog`）
-
-| スコア | 値 |
-|--------|-----|
-| Importance     | ███████░░░ 78 |
-| Trust          | ██████████ 100 |
-| Risk（低=安全）| █░░░░░░░░░ 15 |
-| Freshness      | ███████░░░ 70 |
-| Expression Risk| ░░░░░░░░░░ 0 |
-
-- **Trust Category：** `primary`
-- **判定理由：** 全条件クリア
-
-**本文プレビュー：**
-
-> Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-
----
-
-<a id="article-index-people-must-remain-in-control-of-the-future"></a>
-
-### [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future)
-
-- **ソース：** OpenAI News（`official_blog`）
-- **公開日時：** 2026-11-30T00:00:00+00:00
-- **記事URL：** https://openai.com/index/people-must-remain-in-control-of-the-future
-- **一次ソース：** https://openai.com/index/people-must-remain-in-control-of-the-future（`official_blog`）
-
-| スコア | 値 |
-|--------|-----|
-| Importance     | ███████░░░ 78 |
-| Trust          | ██████████ 100 |
-| Risk（低=安全）| █░░░░░░░░░ 15 |
-| Freshness      | ███████░░░ 70 |
-| Expression Risk| ░░░░░░░░░░ 0 |
-
-- **Trust Category：** `primary`
-- **判定理由：** 全条件クリア
-
-**本文プレビュー：**
-
-> OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+> Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.
 
 ---
 
