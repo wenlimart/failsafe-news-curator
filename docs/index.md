@@ -1,17 +1,18 @@
 # Failsafe News Curator
 フェイルセーフ型ニュースキュレーション基盤
 
-更新日時：2026-12-04 06:04 JST (21:04 UTC)
+更新日時：2026-12-04 19:44 JST (10:44 UTC)
 
 ---
 
 ## 今日の掲載記事
 
-自動選別により、低リスク・一次情報・新鮮と判定された記事 4 件を掲載しています。
+自動選別により、低リスク・一次情報・新鮮と判定された記事 5 件を掲載しています。
 
 ### 2026-12-03
 
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — [Google AI Blog](#article-innovation-and-ai-technology-developers-tools-gemi)
+- [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/) — [Google AI Blog](#article-innovation-and-ai-technology-ai-google-ai-updates-)
 - [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) — [Google AI Blog](#article-innovation-and-ai-products-gemini-app-holiday-tren)
 - [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — [OpenAI News](#article-index-how-we-measure-alignment)
 - [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) — [OpenAI News](#article-business-customer-stories-pillsbury)
@@ -44,6 +45,33 @@
 **本文プレビュー：**
 
 > Update system instructions and tools mid-conversation while preserving your prompt cache.
+
+---
+
+<a id="article-innovation-and-ai-technology-ai-google-ai-updates-"></a>
+
+### [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
+
+- **ソース：** Google AI Blog（`official_blog`）
+- **公開日時：** 2026-12-03T17:00:00+00:00
+- **記事URL：** https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
+- **一次ソース：** https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/（`official_blog`）
+- **QAフラグ：** body_text_too_short
+
+| スコア | 値 |
+|--------|-----|
+| Importance     | ███████░░░ 78 |
+| Trust          | ██████████ 100 |
+| Risk（低=安全）| █░░░░░░░░░ 15 |
+| Freshness      | ██████████ 100 |
+| Expression Risk| ░░░░░░░░░░ 0 |
+
+- **Trust Category：** `primary`
+- **判定理由：** 全条件クリア
+
+**本文プレビュー：**
+
+> Here are Google’s latest AI updates from November 2026
 
 ---
 
@@ -113,7 +141,7 @@
 | Importance     | ███████░░░ 78 |
 | Trust          | ██████████ 100 |
 | Risk（低=安全）| █░░░░░░░░░ 15 |
-| Freshness      | ██████████ 100 |
+| Freshness      | ███████░░░ 70 |
 | Expression Risk| ░░░░░░░░░░ 0 |
 
 - **Trust Category：** `primary`
