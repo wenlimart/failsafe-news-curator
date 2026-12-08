@@ -1,7 +1,7 @@
 # Failsafe News Curator
 フェイルセーフ型ニュースキュレーション基盤
 
-更新日時：2026-12-07 11:45 JST (02:45 UTC)
+更新日時：2026-12-08 16:12 JST (07:12 UTC)
 
 ---
 
@@ -9,29 +9,29 @@
 
 自動選別により、低リスク・一次情報・新鮮と判定された記事 1 件を掲載しています。
 
-### 2026-12-05
+### 2026-12-07
 
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — [OpenAI News](#article-index-joint-statement-recent-advances-cryptography)
+- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — [Google AI Blog](#article-innovation-and-ai-technology-developers-tools-kagg)
 
 [過去ログを見る](archive/)
 
 ---
 
-<a id="article-index-joint-statement-recent-advances-cryptography"></a>
+<a id="article-innovation-and-ai-technology-developers-tools-kagg"></a>
 
-### [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
+### [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
 
-- **ソース：** OpenAI News（`official_blog`）
-- **公開日時：** 2026-12-05T09:00:00+00:00
-- **記事URL：** https://openai.com/index/joint-statement-recent-advances-cryptography
-- **一次ソース：** https://openai.com/index/joint-statement-recent-advances-cryptography（`official_blog`）
+- **ソース：** Google AI Blog（`official_blog`）
+- **公開日時：** 2026-12-07T18:00:00+00:00
+- **記事URL：** https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+- **一次ソース：** https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
 | Importance     | ███████░░░ 78 |
 | Trust          | ██████████ 100 |
 | Risk（低=安全）| █░░░░░░░░░ 15 |
-| Freshness      | ███████░░░ 70 |
+| Freshness      | ██████████ 100 |
 | Expression Risk| ░░░░░░░░░░ 0 |
 
 - **Trust Category：** `primary`
@@ -39,7 +39,7 @@
 
 **本文プレビュー：**
 
-> OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
+> Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.
 
 ---
 
