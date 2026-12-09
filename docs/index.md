@@ -1,30 +1,32 @@
 # Failsafe News Curator
 フェイルセーフ型ニュースキュレーション基盤
 
-更新日時：2026-12-08 16:12 JST (07:12 UTC)
+更新日時：2026-12-09 14:59 JST (05:59 UTC)
 
 ---
 
 ## 今日の掲載記事
 
-自動選別により、低リスク・一次情報・新鮮と判定された記事 1 件を掲載しています。
+自動選別により、低リスク・一次情報・新鮮と判定された記事 3 件を掲載しています。
 
-### 2026-12-07
+### 2026-12-08
 
-- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — [Google AI Blog](#article-innovation-and-ai-technology-developers-tools-kagg)
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — [OpenAI News](#article-index-vulnerability-response-with-ai)
+- [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — [Google AI Blog](#article-products-and-platforms-products-search-nano-banana)
+- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) — [Google AI Blog](#article-products-marketingplatform-analytics-end-of-year-a)
 
 [過去ログを見る](archive/)
 
 ---
 
-<a id="article-innovation-and-ai-technology-developers-tools-kagg"></a>
+<a id="article-index-vulnerability-response-with-ai"></a>
 
-### [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
+### [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 
-- **ソース：** Google AI Blog（`official_blog`）
-- **公開日時：** 2026-12-07T18:00:00+00:00
-- **記事URL：** https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
-- **一次ソース：** https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/（`official_blog`）
+- **ソース：** OpenAI News（`official_blog`）
+- **公開日時：** 2026-12-08T18:00:00+00:00
+- **記事URL：** https://openai.com/index/vulnerability-response-with-ai
+- **一次ソース：** https://openai.com/index/vulnerability-response-with-ai（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
@@ -39,7 +41,53 @@
 
 **本文プレビュー：**
 
-> Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.
+> Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+
+---
+
+<a id="article-products-and-platforms-products-search-nano-banana"></a>
+
+### [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
+
+- **ソース：** Google AI Blog（`official_blog`）
+- **公開日時：** 2026-12-08T17:00:00+00:00
+- **記事URL：** https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+- **一次ソース：** https://blog.google/products-and-platforms/products/search/nano-banana-3-search/（`official_blog`）
+- **QAフラグ：** body_text_too_short
+
+| スコア | 値 |
+|--------|-----|
+| Importance     | ███████░░░ 78 |
+| Trust          | ██████████ 100 |
+| Risk（低=安全）| █░░░░░░░░░ 15 |
+| Freshness      | ██████████ 100 |
+| Expression Risk| ░░░░░░░░░░ 0 |
+
+- **Trust Category：** `primary`
+- **判定理由：** 全条件クリア
+
+---
+
+<a id="article-products-marketingplatform-analytics-end-of-year-a"></a>
+
+### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
+
+- **ソース：** Google AI Blog（`official_blog`）
+- **公開日時：** 2026-12-08T17:00:00+00:00
+- **記事URL：** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+- **一次ソース：** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/（`official_blog`）
+- **QAフラグ：** body_text_too_short
+
+| スコア | 値 |
+|--------|-----|
+| Importance     | ███████░░░ 78 |
+| Trust          | ██████████ 100 |
+| Risk（低=安全）| █░░░░░░░░░ 15 |
+| Freshness      | ██████████ 100 |
+| Expression Risk| ░░░░░░░░░░ 0 |
+
+- **Trust Category：** `primary`
+- **判定理由：** 全条件クリア
 
 ---
 
