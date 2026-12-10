@@ -1,7 +1,7 @@
 # Failsafe News Curator
 フェイルセーフ型ニュースキュレーション基盤
 
-更新日時：2026-12-09 14:59 JST (05:59 UTC)
+更新日時：2026-12-10 18:52 JST (09:52 UTC)
 
 ---
 
@@ -9,24 +9,24 @@
 
 自動選別により、低リスク・一次情報・新鮮と判定された記事 3 件を掲載しています。
 
-### 2026-12-08
+### 2026-12-09
 
-- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — [OpenAI News](#article-index-vulnerability-response-with-ai)
-- [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — [Google AI Blog](#article-products-and-platforms-products-search-nano-banana)
-- [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) — [Google AI Blog](#article-products-marketingplatform-analytics-end-of-year-a)
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — [Google AI Blog](#article-innovation-and-ai-technology-developers-tools-goog)
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — [OpenAI News](#article-index-violence-interventions-in-chatgpt)
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — [OpenAI News](#article-index-mazda-openai-automotive-design-astra)
 
 [過去ログを見る](archive/)
 
 ---
 
-<a id="article-index-vulnerability-response-with-ai"></a>
+<a id="article-innovation-and-ai-technology-developers-tools-goog"></a>
 
-### [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+### [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
 
-- **ソース：** OpenAI News（`official_blog`）
-- **公開日時：** 2026-12-08T18:00:00+00:00
-- **記事URL：** https://openai.com/index/vulnerability-response-with-ai
-- **一次ソース：** https://openai.com/index/vulnerability-response-with-ai（`official_blog`）
+- **ソース：** Google AI Blog（`official_blog`）
+- **公開日時：** 2026-12-09T22:30:00+00:00
+- **記事URL：** https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+- **一次ソース：** https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
@@ -41,19 +41,18 @@
 
 **本文プレビュー：**
 
-> Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+> Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
 
 ---
 
-<a id="article-products-and-platforms-products-search-nano-banana"></a>
+<a id="article-index-violence-interventions-in-chatgpt"></a>
 
-### [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)
+### [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
 
-- **ソース：** Google AI Blog（`official_blog`）
-- **公開日時：** 2026-12-08T17:00:00+00:00
-- **記事URL：** https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-- **一次ソース：** https://blog.google/products-and-platforms/products/search/nano-banana-3-search/（`official_blog`）
-- **QAフラグ：** body_text_too_short
+- **ソース：** OpenAI News（`official_blog`）
+- **公開日時：** 2026-12-09T18:00:00+00:00
+- **記事URL：** https://openai.com/index/violence-interventions-in-chatgpt
+- **一次ソース：** https://openai.com/index/violence-interventions-in-chatgpt（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
@@ -66,17 +65,20 @@
 - **Trust Category：** `primary`
 - **判定理由：** 全条件クリア
 
+**本文プレビュー：**
+
+> Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+
 ---
 
-<a id="article-products-marketingplatform-analytics-end-of-year-a"></a>
+<a id="article-index-mazda-openai-automotive-design-astra"></a>
 
-### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
+### [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
 
-- **ソース：** Google AI Blog（`official_blog`）
-- **公開日時：** 2026-12-08T17:00:00+00:00
-- **記事URL：** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-- **一次ソース：** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/（`official_blog`）
-- **QAフラグ：** body_text_too_short
+- **ソース：** OpenAI News（`official_blog`）
+- **公開日時：** 2026-12-09T16:00:00+00:00
+- **記事URL：** https://openai.com/index/mazda-openai-automotive-design-astra
+- **一次ソース：** https://openai.com/index/mazda-openai-automotive-design-astra（`official_blog`）
 
 | スコア | 値 |
 |--------|-----|
@@ -88,6 +90,10 @@
 
 - **Trust Category：** `primary`
 - **判定理由：** 全条件クリア
+
+**本文プレビュー：**
+
+> Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
 
 ---
 
